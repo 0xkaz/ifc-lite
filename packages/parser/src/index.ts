@@ -47,6 +47,24 @@ export {
   type BlockStoreCounters,
 } from './block-store.js';
 export type { IfcSourceBytes, IfcSourceTransfer } from './source-bytes.js';
+export {
+  PrefetchedAsyncRangeSource,
+  AsyncRangeSourceError,
+  RangeReadCancelledError,
+  MissingRangeBlockError,
+  ShortRangeReadError,
+  RangeSourceRefusalError,
+  UnsupportedRangeOperationError,
+  type AsyncByteRangeSource,
+  type AsyncRangeErrorCode,
+  type SourceRange,
+  type PrefetchedRangeEvidence,
+  type PrefetchedRangeSourceOptions,
+} from './async-range-source.js';
+export {
+  HttpAsyncByteRangeSource,
+  type HttpAsyncRangeSourceOptions,
+} from './http-async-range-source.js';
 export { CompactEntityIndex, CompactEntityIndexBuilder, buildCompactEntityIndex } from './compact-entity-index.js';
 export { scanIfcEntities } from './entity-scanner.js';
 export type { EntityScanPath, EntityScanResult, PreScannedEntityIndex, WasmScanApi } from './entity-scanner.js';
